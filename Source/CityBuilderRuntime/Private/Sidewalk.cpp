@@ -1,0 +1,17 @@
+// Copyright 2023 WorldBLD. All rights reserved.
+
+#include "Sidewalk.h"
+#include "RoadLogging.h"
+
+void ASidewalk::TryMigrateData()
+{
+	if (!bDataMigrated)
+	{
+		if (PerformDataMigration())
+		{
+			UE_LOG(LogRoadEditor, Log, TEXT("[Data Migration] %s had data to migrate, please resave your map"), *UKismetSystemLibrary::GetDisplayName(this));
+			MarkPackageDirty();
+		}
+		bDataMigrated = true;
+	}
+}
