@@ -1,0 +1,31 @@
+# Unreal Engine Ignore List
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.log
+*.pdb
+*.exp
+*.lib
+*.dll
+*.so
+*.dylib
+*.a
+*.o
+
+# IDE
+.vs/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.dbBinaries/
+Intermediate/
+Saved/
